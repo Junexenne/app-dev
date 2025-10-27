@@ -1,3 +1,2 @@
-# My First Repository
-Hello! This is my first project on GitHub.
-
+## Favorite Movie
+I love watching Spider-Man: Across the Spider-Verse!
